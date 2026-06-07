@@ -1,10 +1,3 @@
-# ♪ 自分だけの世界
-
-<img src="ima.webp" width="500">
-
-### 🎧 Now Playing
-
-<img src="player.png" width="650">
 
 ```txt
 自分だけの世界を想像することは楽しい。

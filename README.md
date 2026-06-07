@@ -6,13 +6,13 @@
 
 <br>
 
-<img src="YOUR_MIKU_IMAGE" width="500">
+<img src="ima.webp" width="500">
 
 <br>
 
 ### 🎧 Now Playing
 
-<img src="YOUR_PLAYER_IMAGE" width="650">
+<img src="player.png" width="650">
 
 </div>
 

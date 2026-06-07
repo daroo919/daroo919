@@ -1,49 +1,17 @@
-<div align="center">
-
-# daroo919
-
-『自分だけの世界を創る。』
-
-<br>
+# ♪ 自分だけの世界
 
 <img src="ima.webp" width="500">
-
-<br>
 
 ### 🎧 Now Playing
 
 <img src="player.png" width="650">
 
-</div>
-
----
-
-## ▶ Now Making
-
-* 🎮 Game Development
-* 🌐 Web Projects
-* 💡 Random Ideas
-
----
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=daroo919&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=daroo919&label=visitors&color=C792EA&style=flat" />
-
-</div>
-
----
-
 ```txt
-> booting system...
-> loading ideas...
-> listening to miku...
-```
+自分だけの世界を想像することは楽しい。
+でも、それを実際に見ることができたらもっと楽しい。
 
-```txt
-Listening to Hatsune Miku while creating my own world...
-```
+あなたも自分だけのゲームを作り、
+その世界を探検し、楽しみ、
+少しずつ世界を広げていってほしい。
+
+私がそうだったように。
